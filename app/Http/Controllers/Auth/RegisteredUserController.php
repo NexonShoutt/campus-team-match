@@ -44,7 +44,7 @@ class RegisteredUserController extends Controller
         // --- MULAI INTEGRASI WHATSAPP ---
         
         // 1. Siapkan Pesan untuk Admin
-        $admin_wa = ''; // Ganti dengan Nomor WA Admin/Dosen (Tujuan)
+        $admin_wa = '6285657178694'; // Ganti dengan Nomor WA Admin/Dosen (Tujuan)
         $pesan = "🔔 *Pendaftar Baru!*\n\n" .
                  "Nama: " . $user->name . "\n" .
                  "NIM: " . $user->nim . "\n" .
@@ -63,7 +63,7 @@ class RegisteredUserController extends Controller
     // Fungsi Tambahan untuk CURL ke Fonnte
     private function sendFonnte($target, $message)
     {
-        $token = ''; // <--- PASTIKAN INI BENAR
+        $token = 'WotC9M8vWAb2g2dsjjou'; // <--- PASTIKAN INI BENAR
 
         $curl = curl_init();
 
